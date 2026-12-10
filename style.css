@@ -109,6 +109,7 @@
 .footer {
   background-color: #393f4d;
   grid-column: span 2;
+  place-content: center;
 }
 
 .footer p {
