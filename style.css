@@ -7,7 +7,6 @@
   text-align: center;
   display: grid;
   grid-template-columns: 1fr 4fr;
-  grid-template-rows: repeat(2, 1fr) 5fr 1fr;
   gap: 4px;
 }
 
@@ -24,6 +23,7 @@
   grid-column: span 2;
   display: grid;
   grid-template-columns: 1fr 2fr;
+  place-content: center;
 }
 
 .nav ul,
@@ -67,6 +67,7 @@
 .nav {
   background-color: #C50208;
   grid-column: 2 / 3;
+  place-content: center;
 }
 
 .nav ul li {
